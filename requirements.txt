@@ -1,0 +1,14 @@
+# Library yang terdeteksi pada runtime Google Colab saat pengecekan
+scikit-learn==1.6.1
+transformers==5.24.1
+sentence-transformers==5.7.0
+bertopic==0.17.4
+gensim==4.4.0
+torch==2.14.1+cpu
+pandas==2.2.3
+numpy==2.4.6
+umap-learn==0.5.12
+hdbscan==0.8.44
+requests==2.34.2
+nltk==3.10.4
+google-play-scraper==1.4.0
